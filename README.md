@@ -7,3 +7,7 @@
 ### Środowisko i biblioteki
 * Python: 3.11.18
 * clipspy: 1.0.6
+
+```bash
+pip install -r requirements.txt
+python3 app.py
